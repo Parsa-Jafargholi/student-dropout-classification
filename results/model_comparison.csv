@@ -1,0 +1,8 @@
+model,accuracy,macro_f1
+Always Graduate,0.4994,0.2221
+KNN (k=27),0.6497,0.6116
+Decision tree (depth 4),0.6893,0.6332
+Random forest (unlimited depth),0.6565,0.5971
+Random forest (depth 8),0.6859,0.6415
+Bagging,0.6463,0.5854
+AdaBoost,0.6701,0.6151

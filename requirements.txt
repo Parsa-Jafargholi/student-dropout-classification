@@ -1,0 +1,8 @@
+notebook
+pandas
+openpyxl
+numpy
+matplotlib
+seaborn
+scikit-learn>=1.2
+imbalanced-learn
